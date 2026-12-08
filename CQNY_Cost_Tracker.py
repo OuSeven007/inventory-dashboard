@@ -52,6 +52,14 @@ def load_data():
                 "reserved": d.get("reserved_units", 0),
                 "incoming_stock": d.get("incoming_stock", 0),
                 "Piece Cost": d.get("piece_cost", None),
+                 "carton_length": d.get("carton_length", 0),
+                "carton_width": d.get("carton_width", 0), 
+                "carton_height": d.get("carton_height", 0),
+                "carton_weight": d.get("carton_lbs", 0),
+                "piece_length": d.get("piece_length", 0),
+                "piece_width": d.get("piece_width", 0),
+                "piece_height": d.get("piece_height", 0),
+                "piece_weight": d.get("piece_lbs", 0),
             })
 
         df = pd.DataFrame(data)
